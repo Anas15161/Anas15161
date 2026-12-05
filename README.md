@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/anashaddou-91600a308"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/anas-haddou-91600a308/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:haddouanas18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Rabat-Maroc-C1272D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localisation" />
 <img src="https://img.shields.io/badge/PFE_2027-Disponible-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Disponibilité" />
@@ -238,7 +238,7 @@ flowchart LR
 Un stage **PFE**, un projet **data** ou **full stack** ? Contactez-moi.
 
 <a href="mailto:haddouanas18@gmail.com"><img src="https://img.shields.io/badge/Me_contacter-haddouanas18%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://linkedin.com/in/anashaddou-91600a308"><img src="https://img.shields.io/badge/Voir_mon_profil-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/anas-haddou-91600a308/"><img src="https://img.shields.io/badge/Voir_mon_profil-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:2C5364,100:0F2027&height=120&section=footer" alt="Footer" />
 
